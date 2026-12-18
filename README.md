@@ -4,6 +4,8 @@
 
 **正式地址：<https://yaoxueyuan-weekly-plan.pages.dev/>**
 
+> ⚠️ **微信里打不开这个地址**（微信对 `*.pages.dev` 域名有限制，会报 `ERR_CONNECTION_RESET`）。要用微信发链接给老师时，请发入口页 <https://guan4425390.github.io/yaoxueyuan-weekly-plan/>，页面会提示「点右上角 ··· → 在浏览器中打开」，点一下即可正常进入；普通浏览器打开入口页会自动跳转，无需操作。彻底根治需给系统绑定一个已备案的自有域名。
+
 > 目前完全跑在 Cloudflare（Pages + D1），**不依赖 WorkBuddy 后端，也没有任何第三方令牌**。
 > GitHub 仓库 <https://github.com/guan4425390/yaoxueyuan-weekly-plan> 只作为代码存档；打开 <https://guan4425390.github.io/yaoxueyuan-weekly-plan/> 会自动跳到上面的正式地址。
 
@@ -73,4 +75,4 @@ node tools/dev_api.mjs           # 本地起服务（127.0.0.1:8787），不碰�
 
 ---
 
-最后更新：2026-11-07
+最后更新：2026-12-18
