@@ -64,6 +64,8 @@ npx wrangler pages deploy        # 部署（读 wrangler.toml）
 python tools/verify_cf.py https://yaoxueyuan-weekly-plan.pages.dev   # 线上 16 项验证
 python tools/init_d1.py          # 把 .data/db.clean.json 生成建表 SQL
 python tools/d1_put.py <json>    # 整份数据写回 D1（带版本号）
+python tools/sync_from_old.py --dry-run   # 比对旧 WorkBuddy 后台与本后台的差异
+python tools/sync_from_old.py             # 把旧后台新数据补进来（并集，不删）
 node tools/dev_api.mjs           # 本地起服务（127.0.0.1:8787），不碰线上
 ```
 
